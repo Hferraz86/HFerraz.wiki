@@ -2,7 +2,7 @@
 
 ***
 
-Short statement:
+**Short statement:**
 
 Understanding how data is processed until it reaches my eyes, or how it travels from my eyes to someone else's, is not only obvious but also fundamental for anyone looking to enter the field. However, above all, it's incredibly challenging. I would be lying if I said that all this "sudden" information didn't leave me with more doubts than certainties, but that's part of the process
 
