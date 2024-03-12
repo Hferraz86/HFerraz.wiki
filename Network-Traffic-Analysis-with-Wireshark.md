@@ -16,9 +16,13 @@ The OSI (Open Systems Interconnection) model is a framework that describes netwo
 
 This layer deals with the transmission of raw bits through physical mediums such as copper cables, optical fiber, or radio waves. It defines the electrical, mechanical, and functional characteristics of network devices.
 
+Exep: Ethernet Cable
+
 2. Data Link Layer: FRAMES
 
 Responsible for the reliable transfer of data between adjacent devices on the same Local Area Network (LAN). It provides error detection and correction, medium access control, and physical addressing of devices.
+
+Exep: MAC Address / DLC
 
 This is where the first TCP rules begin to exist.
 
@@ -26,21 +30,33 @@ This is where the first TCP rules begin to exist.
 
 This layer manages the route of data through the network, including routing, switching, and forwarding of packets. It also deals with issues such as logical addressing and data encapsulation.
 
+Exep: IP Address
+
 4. Transport Layer: SEGMENTS
 
-Responsible for delivering data reliably and orderly between end hosts. It segments the data into smaller units, controls data flow, and provides error control and recovery.
+Responsible for delivering data reliably and orderly between end hosts. It segments the data into smaller units, controls data flow, and provides error control and recovery. "Post Office"
+
+Exep: TCP / UDP 
 
 5. Session Layer: DATA
 
 This layer establishes, maintains, and terminates communication sessions between applications on different devices. It deals with synchronization, dialogue management, and fault recovery.
 
+Exep: Control Protocols
+
 6. Presentation Layer: DATA
 
 Responsible for translating, encrypting, and compressing data to ensure they are presented properly to the receiving application. It handles issues such as character encoding, data formatting, and encryption.
 
+Exep: Character encoding
+
+*Combined with Application Layer.
+
 7. Application Layer: DATA
 
 This is the layer closest to the end user and provides interfaces to network applications such as email, web browsing, and file transfer. It includes high-level protocols for application communication.
+
+Exep: Http
 
 
  
