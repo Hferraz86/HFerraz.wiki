@@ -66,7 +66,7 @@ Exep: Http
 
 Hardware Layers: 1 Physical / 2 Data Link Layer / 3 Network Layer.
 
-Software Layers: 4 Transport (The heart of OSI) / 5 Session / 8 Presentation / 7 Application.
+Software Layers: 4 Transport (The heart of OSI) / 5 Session / 6 Presentation / 7 Application.
 
 Hardware Layers: These layers involve the physical components of the network, such as cables, connectors, network interface cards (NICs), switches, routers, etc. Hardware layers deal with the transmission and reception of signals over the physical medium.
 
