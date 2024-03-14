@@ -28,18 +28,20 @@ Let's imagine a YouTube video that has been uploaded. When I click play, I will 
 
 **List and describe the ports used for the following:**
 
-    Telnet: A Telenet utiliza o porto 23, ele efectua basicamente o mesmo que o porto 22 com a grande diferença de os dados não serem encriptados.
+  Telnet: Telnet uses port 23, and it essentially performs the same function as port 22, with the significant difference that the data is not encrypted.
 
-    SSH: O Secure Shell utiliza o porto 22, assim como o Telnet 23 permite-nos conectar remotamente por CLI a uma máquina, a grande diferença é que os dados são encriptados ao contrário do Telnet 23.
+SSH: Secure Shell uses port 22, just like Telnet uses port 23, allowing us to remotely connect via CLI to a machine. The significant difference is that data is encrypted, unlike Telnet on port 23.
 
-    DNS: Domain Name System utiliza o porto 53, o DNS 53 utiliza preferencialmente o protocolo UDP,mas se os dados se tornarem demasiado grandes ele utilizará o TCP, basicamente ele existe para em vez de termos que escrever o destino utilizando por exemplo IP's podemos escrever o nome.
+DNS: Domain Name System uses port 53. DNS 53 preferably uses the UDP protocol, but if the data becomes too large, it will use TCP. Essentially, DNS exists so that instead of having to write the destination using, for example, IPs, we can write the name.
 
-    SMTP: Utiliza o porto 25, SMTP 25 ou TCP 25 serve essencialmente para troca de mensagens como por exemplo os emails, se tivermos a utilizar uma forma criptografada teremos então o TLS que utiliza o porto TCP 587. 
+SMTP: It uses port 25. SMTP 25 or TCP 25 essentially serves for message exchange, such as emails. If we are using encryption, then we have TLS, which uses TCP port 587.
 
-    HTTP: Utiliza o porto 80, se nos estamos a comunicar com servidor Web então estamos utilizando o protocolo de transferência de hipertexto TCP 80, ele envia informações entre o cliente e o servidor através de um canal de comunicação não criptografado. 
+HTTP: It uses port 80. If we are communicating with a web server, we are using the Hypertext Transfer Protocol TCP 80, which sends information between the client and the server through an unencrypted communication channel.
 
-    HTTPS: Já o Hypertext Transfer Protocol Secure utiliza o TCP 443. A comunicação é criptografada. 
+HTTPS: Hypertext Transfer Protocol Secure uses TCP 443. The communication is encrypted.
 
-    RDP: O Remote Desktop Protocol utiliza TCP 3389, como o Telnet 23 e o SSH 22 permite-nos conectar remotamente a uma máquina, os ostros dois por CLI e o RDP oferece a experiência GUI.
+RDP: Remote Desktop Protocol uses TCP 3389. Like Telnet 23 and SSH 22, it allows us to remotely connect to a machine, with the other two via CLI and RDP offering a GUI experience.
 
-    Ping: PING is ICMP type 8 (echo request/reply), so no ports. Podemos fazer uma analogia com o POST quando ligamos o nosso PC, só que aqui ele vê se existe comunicação entre nós e o outro IP's.
+Ping: PING is ICMP type 8 (echo request/reply), so no ports are involved. We can make an analogy with POST when we turn on our PC, but here it checks if there is communication between us and the other IPs.
+
+
