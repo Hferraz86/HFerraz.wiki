@@ -1,6 +1,6 @@
 **## **What is a Port Scanner and How Does it Work?****
 
-##     What is a port? Describe it with an analogy that would help a family member understand.
+**What is a port? Describe it with an analogy that would help a family member understand.**
 
 Let's think of a computer networking port as docks in a harbor for boats.
 
