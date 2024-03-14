@@ -10,7 +10,7 @@ Similarly, in computer networks, a port is like a dock designated for data. Diff
 
 Just as ships need to dock at the appropriate dock to unload and load cargo, or for embarkation and disembarkation of passengers, data needs to arrive at the correct port to reach its intended destination or service on a computer or network device. Therefore, ports serve as specific entry points or channels for the flow of data in and out of a computer or network service, much like docks serve as designated locations for ships to load and unload cargo or for embarkation and disembarkation of passengers in a harbor.
 
-## # **    What does a port scanner send to a port to check the current status?**
+**What does a port scanner send to a port to check the current status?**
 
 When we talk about the TCP protocol, a port scanner can send a SYN packet to check if a port is open, while a UDP port scanner can send a UDP packet for the same purpose. The goal is to analyze the received response (if any) to determine if the port is open, closed, or filtered.
 
