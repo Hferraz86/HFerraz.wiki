@@ -72,4 +72,8 @@ Hardware Layers: These layers involve the physical components of the network, su
 
 Software Layers: These layers involve the logical processes and protocols that manage data communication between devices.
 
+read more at the link:
+
+https://docs.google.com/document/d/1hX8QeqGo95r-hQX2Bj716Svn-j8EYi6zmoKvB7hD_Bo/edit?usp=sharing
+
 
