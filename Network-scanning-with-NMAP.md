@@ -14,7 +14,7 @@ Just as ships need to dock at the appropriate dock to unload and load cargo, or 
 
 When we talk about the TCP protocol, a port scanner can send a SYN packet to check if a port is open, while a UDP port scanner can send a UDP packet for the same purpose. The goal is to analyze the received response (if any) to determine if the port is open, closed, or filtered.
 
-**    When a port scanner sends a request to connect, what are the three possible responses? Describe them.**
+**When a port scanner sends a request to connect, what are the three possible responses? Describe them.**
 
 A port scanner has three possible outcomes: open, closed, or filtered.
 
@@ -22,7 +22,7 @@ If it's open, the computer asks (SYN) and responds if it can help with something
 If it's closed, it will inform that the port is unavailable or in use at that moment.
 If it's filtered, the computer will simply ignore the request.
 
-**    What is the difference between TCP and UDP?**
+**What is the difference between TCP and UDP?**
 
 Let's imagine a YouTube video that has been uploaded. When I click play, I will receive the data via TCP, but if I join a live stream on YouTube, it will arrive via UDP. This means that TCP is slower but orders the data, while UDP is faster, which can sometimes lead to data loss or packet alteration.
 
