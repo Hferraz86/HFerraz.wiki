@@ -72,8 +72,31 @@ Hardware Layers: These layers involve the physical components of the network, su
 
 Software Layers: These layers involve the logical processes and protocols that manage data communication between devices.
 
-read more at the link:
+**What Is Wireshark and How Is It Used?**
 
-https://docs.google.com/document/d/1hX8QeqGo95r-hQX2Bj716Svn-j8EYi6zmoKvB7hD_Bo/edit?usp=sharing
 
+**What is Wireshark?**
+
+In simple terms, Wireshark analyzes network protocols. It allows you to capture and interactively browse the traffic running on a computer network in real time. It can capture data from a live network connection and color-codes it or read data from a file, and then display detailed information about network packets in a format readable to us mere mortals. It's used for network troubleshooting, analysis, software and protocol development, finding threats, irregular traffic, or "non-normal" activity.
+
+What is a packet?
+
+In computer networking, data is divided into packets for efficient and reliable transmission over a network. Each packet contains a portion of the data being transmitted, along with the necessary information for routing and delivery to its destination. When data is sent from one device to another on a network, it's broken down into packets, which are then transmitted individually and reassembled at the receiving end.
+
+Let's imagine that we're sending a physical letter to a friend. Before sending it, we put the recipient's address (destination) and our own address, in case delivery is not possible (origin). The letter is a packet that contains data. It can be a single packet or several. For example, if we make a large order on Amazon, such as a new PC and a gaming chair, the order may be divided into two or more packets to facilitate transportation. This is what we call "fragmentation" of the data. We may also have a tracking code on the order to track its journey, which represents a clear case of "control information."
+
+In summary, network packets are like parcels containing parts of your message (data), along with address information (destination and origin), and control information (such as sequencing and error detection), allowing them to be sent over the network efficiently and reliably.
+
+
+What 3 high-level things does Wireshark accomplish? 
+
+Packet capture / Packet Analysis / Packet Filtering
+
+How could these be used for nefarious purposes? 
+
+Denial of Service (DoS) Attacks / Network Reconnaissance / Network Eavesdropping
+
+And for benevolent purposes?
+
+Troubleshooting / Security Analysis / Protocol Development
 
