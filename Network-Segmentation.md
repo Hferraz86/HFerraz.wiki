@@ -48,7 +48,7 @@ The answer above intentionally provides a wrong total of IPs because we have thi
 # ## What Is Network Segmentation and Why It Matters?
 
 
-![](https://ibb.co/xHd5Yxq)
+![(https://ibb.co/xHd5Yxq)]
 
 The picture above is of an airport access card, where the letters refer to the areas the holder has access to. For example, a McDonald's employee will have only the letter 'L' on their card, as they only need access to the commercial area of ​​the airport, while a pilot will have access to the letters 'L', 'I' (international), and 'P' (placa (portuguese)), which refers to the area where the planes are parked. What does the airport achieve with this segmentation? The answer seems straightforward: each employee has access only to the areas necessary to perform their duties, resulting in greater organization and security.
 
