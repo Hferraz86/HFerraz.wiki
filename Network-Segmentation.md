@@ -1,5 +1,3 @@
-# ## Network Segmentation
-
 
 ##     What is CIDR notation? a CIDR block?
 
@@ -11,14 +9,15 @@ With IP addresses on the internet, it works similarly. CIDR is like an organizat
 
 Just as we can separate clothes by type (shorts, pants, etc.), CIDR divides IP addresses into parts:
 
-    IP address: It's like the number of our mansion. It identifies a specific device on the network.
-    Subnet mask: It's like the postal code of the city. It defines which part of the IP address identifies the network and which part identifies the individual device within the network.
+IP address: It's like the number of our mansion. It identifies a specific device on the network.
+
+Subnet mask: It's like the postal code of the city. It defines which part of the IP address identifies the network and which part identifies the individual device within the network.
 
 Benefits of CIDR:
 
-    Avoids wasting IP addresses: Let's imagine if we had to put all our clothes in one place in the closet. It would be a mess and we would be wasting drawers! CIDR allows dividing IP addresses into smaller subnets, like drawers, to optimize resource usage.
+Avoids wasting IP addresses: Let's imagine if we had to put all our clothes in one place in the closet. It would be a mess and we would be wasting drawers! CIDR allows dividing IP addresses into smaller subnets, like drawers, to optimize resource usage.
 
-    Increases network security: Imagine if our belongings at work were kept in the same room as those of other employees. It would be easy for someone to take something that doesn't belong to them. CIDR allows creating separate virtual networks for different departments or user groups, increasing information security, such as having individual lockers for each employee to store their belongings.
+Increases network security: Imagine if our belongings at work were kept in the same room as those of other employees. It would be easy for someone to take something that doesn't belong to them. CIDR allows creating separate virtual networks for different departments or user groups, increasing information security, such as having individual lockers for each employee to store their belongings.
 
 In summary, CIDR is like an organizational system that helps manage IP addresses on the internet, making it more efficient and secure.
 
