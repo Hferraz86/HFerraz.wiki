@@ -40,7 +40,7 @@ Since each octet has 8 bits, the range of possible values in decimal is:
 It tells us how many bits are allocated for the network and how many are left for IPs. For example, /24 tells us that 24 bits are for the network, leaving 8 for IPs. As we can have 0 or 1, we end up with 2^8 = 256 possibilite IP numbers. 
 
 
-    **How many IP addresses are in the CIDR block 10.0.0.0/24?**
+**How many IP addresses are in the CIDR block 10.0.0.0/24?**
 
 The answer above intentionally provides a wrong total of IPs because we have this question right after. The calculation is the same as we did above, but here we remind that there are two IPs reserved for the network and broadcast addresses, meaning 256-2=254.
 
@@ -65,12 +65,12 @@ Better performance: By dividing the network into subnets, traffic is directed mo
 Easier management: Segmentation makes it easier to identify and resolve issues in a specific subnet without affecting the rest of the network.
 
 
- **   In your own words, describe network segmentation.**
+ **In your own words, describe network segmentation.**
 
 Network segmentation is the process of dividing a computer network into smaller and isolated parts, thus creating distinct subnetworks. This is done to limit access to certain parts of the network, control data traffic, and protect confidential information. Each subnet can have its own access rules and security policies, allowing different types of devices and data to have different levels of protection. In summary, network segmentation is like dividing a large area into smaller and manageable zones, aiming to improve the security, performance, and control of the network as a whole.
 
 
-    **Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?**
+**Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?**
 
 I disagree. Although a well-configured firewall is an important part of network security, segmentation is even more crucial.
 
@@ -78,7 +78,7 @@ Let's look at this like an onion, where we want to defend its core. If we have o
 
 Let's go back to the airport analogy. Imagine the airport with only one access control for its entire area; we would easily see passengers casually walking on the runway, kitchen staff in aircraft maintenance areas, in short, a complete disaster. That's why we segment access, just like a network.
 
-    **What is a screened subnet?**
+**What is a screened subnet?**
 
 A 'screened subnet' (filtered subnet) is a concept used in network security to protect an organization's internal network from unauthorized access from the internet.
 
@@ -90,7 +90,6 @@ This configuration allows systems in the DMZ to be accessed from the internet bu
 
 In other words, all people or staff have access to the public area of the airport, staff and passengers have access to the first access control, a common area like Lounge areasthat we can call our DMZ, after that, each one has access to specific areas they need.
 
-
-    **Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?**
+**Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?**
 
 Here we have a clear example of the analogies we gave of the airport, these elements serve to control access and behaviors in restricted access areas.
