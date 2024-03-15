@@ -1,5 +1,5 @@
 
-##     What is CIDR notation? a CIDR block?
+**What is CIDR notation? a CIDR block?**
 
 Organizing the "Mess" of IPs
 
