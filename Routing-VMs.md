@@ -1,7 +1,7 @@
 # Routing
 
 
-## Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?
+**Which network mode in VirtualBox can be used to emulate unplugging the Ethernet cable from the network?**
 
 The network mode in VirtualBox that can be used to simulate unplugging the Ethernet cable from the network is the "Disconnected" mode. This mode essentially turns off the network connectivity of the virtual machine, making it completely isolated from the external network, as if the Ethernet cable were removed.
 
