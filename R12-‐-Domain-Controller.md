@@ -15,6 +15,9 @@ Group policies are like rules or guidelines set by the organizers of the event (
 Domains are versatile and can be used in various ways beyond what was covered in the reading:
 
 Centralized management of resources: Domains can be used to manage not just computers and users, but also other network resources like printers, scanners, or even IoT devices.
+
 Authentication for remote access: Domains can provide secure authentication for remote users accessing the network from outside the office, such as through VPN connections.
+
 Integration with cloud services: Domains can be integrated with cloud services to extend their functionality, such as using Azure Active Directory for identity management in hybrid environments.
+
 Compliance and auditing: Domains can be used to enforce compliance with regulations and industry standards by implementing policies for data security, access control, and auditing.
