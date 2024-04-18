@@ -8,7 +8,7 @@ In the publicly-accessible part of the VPC, you might have services like a store
 
 **What are the trade-offs of using a VPC vs traditional infrastructure?**
 
-Using a VPC is like living in a modern apartment compared to a traditional house:
+Using a VPC is like living in a modular house compared to a traditional house:
 
 Scalability: With a VPC, it's easier to add more space or resources when you need them, just like adding more rooms to an apartment.
 Security: VPCs offer better security features, like having a gated community with security guards, which helps keep unwanted visitors out.
