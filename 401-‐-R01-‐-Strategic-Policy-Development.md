@@ -10,9 +10,13 @@ Just like Caesar's wife, we don't settle for just being secure; we also strive t
 # **What are the five SOC2 Trust Principles?**
 
 **Security**: Protecting information from vulnerabilities and unauthorized access
+
 **Availability**: Ensuring employees and clients can rely on your systems to do their work 
+
 **Processing integrity**: Verifying that company systems operate as intended
+
 **Confidentiality**: Protecting confidential information by limiting its access, storage, and use
+
 **Privacy**: Safeguarding sensitive personal information against unauthorized users
 
 # **How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?**
