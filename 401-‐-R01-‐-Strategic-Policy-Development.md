@@ -19,7 +19,7 @@ Just like Caesar's wife, we don't settle for just being secure; we also strive t
 
 Look to SOC2 like a military base. At level 1, it's as if we fortified the main entrances and vital areas of the base with fences and guard posts to prevent invasions. This would be equivalent to implementing basic security controls like firewalls and access policies.
 
-At level 2, we installed surveillance systems and conducted regular patrols to monitor any suspicious activity around the base. Here, we add more advanced controls like constant network monitoring and intrusion detection.
+At level 2, we installed surveillance systems, conducted regular patrols, and deployed drones for aerial surveillance to monitor any suspicious activity around the base. Here, we add more advanced controls like constant network monitoring and intrusion detection
 
 At level 3, we hired an elite team to defend the base 24/7, ensuring its security even in extreme situations. Additionally, we installed advanced air defense systems like Patriot missile batteries to detect and neutralize any threats from the air. We also deployed skilled sniper teams equipped with precision rifles to eliminate threats from a distance, and ground defense teams armed with Javelin anti-tank missiles to counter ground threats effectively. Moreover, we fortified our defenses with heavy artillery such as the M777 howitzer to provide additional firepower and deter potential attackers. This is the highest level of security, involving rigorous audits, penetration testing, and proactive measures to ensure the continuous security of data. Each level adds extra layers of protection, ensuring data security and customer confidence.
 
