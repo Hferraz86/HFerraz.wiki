@@ -1,8 +1,8 @@
-**# What are three benefits of following CIS Benchmarks?**
+# **What are three benefits of following CIS Benchmarks?**
 
    **Enhanced Security:** CIS Benchmarks provide best practices for securing systems and networks, which helps in reducing vulnerabilities and protecting against cyber threats.
 
-   ** Compliance Standards:** Adhering to CIS Benchmarks helps organizations meet regulatory requirements and industry standards, making audits easier and avoiding potential fines.
+   **Compliance Standards:** Adhering to CIS Benchmarks helps organizations meet regulatory requirements and industry standards, making audits easier and avoiding potential fines.
 
    **Operational Efficiency:** Implementing these guidelines can lead to more effective and efficient security management, reducing the time and resources needed to monitor and address security issues.
 
@@ -14,9 +14,9 @@
 
    **Cloud Environments:** Standards for cloud services including AWS, Azure, and Google Cloud.
 
-   ** Network Devices:** Configurations for network devices like routers and firewalls.
+   **Network Devices:** Configurations for network devices like routers and firewalls.
 
-   ** Applications:** Best practices for application software, including databases and web platforms.
+   **Applications:** Best practices for application software, including databases and web platforms.
 
    **Mobile Environments:** Guidelines for mobile devices and mobile operating systems.
 
