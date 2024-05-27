@@ -1,26 +1,26 @@
 **# What are three benefits of following CIS Benchmarks?**
 
-    **Enhanced Security:** CIS Benchmarks provide best practices for securing systems and networks, which helps in reducing vulnerabilities and protecting against cyber threats.
+   **Enhanced Security:** CIS Benchmarks provide best practices for securing systems and networks, which helps in reducing vulnerabilities and protecting against cyber threats.
 
    ** Compliance Standards:** Adhering to CIS Benchmarks helps organizations meet regulatory requirements and industry standards, making audits easier and avoiding potential fines.
 
-    **Operational Efficiency:** Implementing these guidelines can lead to more effective and efficient security management, reducing the time and resources needed to monitor and address security issues.
+   **Operational Efficiency:** Implementing these guidelines can lead to more effective and efficient security management, reducing the time and resources needed to monitor and address security issues.
 
 # **What are the seven core categories of CIS Benchmarks?**
 
-    **Operating Systems:** Guidelines for securing operating systems like Windows, Linux, and macOS.
+   **Operating Systems:** Guidelines for securing operating systems like Windows, Linux, and macOS.
 
-    **Server Software:** Recommendations for server software such as Apache, Nginx, and IIS.
+   **Server Software:** Recommendations for server software such as Apache, Nginx, and IIS.
 
-    **Cloud Environments:** Standards for cloud services including AWS, Azure, and Google Cloud.
+   **Cloud Environments:** Standards for cloud services including AWS, Azure, and Google Cloud.
 
    ** Network Devices:** Configurations for network devices like routers and firewalls.
 
    ** Applications:** Best practices for application software, including databases and web platforms.
 
-    **Mobile Environments:** Guidelines for mobile devices and mobile operating systems.
+   **Mobile Environments:** Guidelines for mobile devices and mobile operating systems.
 
-    **Containers and Microservices:** Rules for container environments like Docker and Kubernetes.
+   **Containers and Microservices:** Rules for container environments like Docker and Kubernetes.
 
 # **How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?**
 
