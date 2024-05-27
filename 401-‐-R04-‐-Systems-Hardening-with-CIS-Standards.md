@@ -24,8 +24,8 @@
 
 # **How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?**
 
-    **Proven Compliance Framework:** Explain that CIS Benchmarks are globally recognized and can serve as a solid foundation for meeting various compliance standards such as GDPR, HIPAA, and ISO/IEC 27001, thus streamlining the audit process.
+   **Proven Compliance Framework:** Explain that CIS Benchmarks are globally recognized and can serve as a solid foundation for meeting various compliance standards such as GDPR, HIPAA, and ISO/IEC 27001, thus streamlining the audit process.
 
-    **Risk Reduction:** Provide evidence showing how implementing CIS Benchmarks can significantly reduce security risks, lowering the chances of cyber incidents and the associated costs of incident response and data breaches.
+   **Risk Reduction:** Provide evidence showing how implementing CIS Benchmarks can significantly reduce security risks, lowering the chances of cyber incidents and the associated costs of incident response and data breaches.
 
-    **Efficiency and Time Savings:** Highlight that CIS Benchmarks offer clear guidelines and best practices that simplify and expedite the process of implementing security policies, saving time and resources for the IT team.
+   **Efficiency and Time Savings:** Highlight that CIS Benchmarks offer clear guidelines and best practices that simplify and expedite the process of implementing security policies, saving time and resources for the IT team.
