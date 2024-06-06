@@ -2,11 +2,11 @@
 
 SOCs, or Security Operations Centers, typically carry out the following critical tasks to protect enterprises:
 
-**Security Monitoring:** Continuously monitoring network traffic, systems, and endpoints for signs of malicious activity or breaches.
+**Security Monitoring:** They keep an eye on all the data coming in and out of the network to spot suspicious activities.
 
-**Incident Response:** Investigating and responding to security incidents, including containment, eradication, and recovery efforts.
+**Threat Detection:** They look for signs of trouble, like attempted hacks or malware, and alert the security team.
 
-**Threat Intelligence:** Gathering, analyzing, and utilizing information about potential and current threats to improve defenses and inform proactive security measures.
+**Incident Response:** If something bad happens, like a hacker attack, they help fix the problem and make sure the network is safe again.
 
 # **Explain what a SIEM solution is and how the SOC utilizes it in non-technical terms.**
 
