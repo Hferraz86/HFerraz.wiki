@@ -21,19 +21,25 @@ Monitoring and Logs: Implement continuous monitoring and access logs to quickly 
 
 Following the example of Red Bull, let's imagine the electronics engineering department develops a new command interface between the driver and the car's electronics and engine. When they send this new framework to the team handling the engine, Mercedes manages to tamper with this data, obviously leading to a problem. How can they defend themselves:
 
-    Digital Signatures: Use digital signatures to ensure that the data has not been altered. Digital signatures allow verifying the integrity and authenticity of the data.
-    Checksums and Hashes: Implement checksums or hashes (like SHA-256) to verify the integrity of the files. Any alteration in the data will result in a different hash.
-    Version Control: Use version control systems to track and revert unauthorized or incorrect changes.
-    Regular Backups: Regularly back up the data to ensure that previous versions can be restored in case of tampering.
+Digital Signatures: Use digital signatures to ensure that the data has not been altered. Digital signatures allow verifying the integrity and authenticity of the data.
+
+Checksums and Hashes: Implement checksums or hashes (like SHA-256) to verify the integrity of the files. Any alteration in the data will result in a different hash.
+
+Version Control: Use version control systems to track and revert unauthorized or incorrect changes.
+
+Regular Backups: Regularly back up the data to ensure that previous versions can be restored in case of tampering.
 
 **Availability**:
 
 Red Bull, having a fantastic cybersecurity department, has managed to ensure the confidentiality and integrity of their data, but they also need it to be available. Imagine during a race, the refueling team loses communication with the chief engineer about how much fuel to put in. They can adopt the following measures:
 
-    Redundancy and Failover: Implement redundancy and failover systems, such as backup servers and load balancing, to ensure that the data is always accessible even if one component fails.
-    Regular Maintenance: Perform regular maintenance and system updates to prevent unforeseen failures and improve performance.
-    Disaster Recovery Plan: Develop and regularly test a disaster recovery plan to ensure that data can be quickly restored in the event of a loss.
-    Resource Monitoring: Continuously monitor server resources (CPU, memory, storage) to ensure that the server is not overloaded and can handle peak demands.
+Redundancy and Failover: Implement redundancy and failover systems, such as backup servers and load balancing, to ensure that the data is always accessible even if one component fails.
+
+Regular Maintenance: Perform regular maintenance and system updates to prevent unforeseen failures and improve performance.
+
+Disaster Recovery Plan: Develop and regularly test a disaster recovery plan to ensure that data can be quickly restored in the event of a loss.
+
+Resource Monitoring: Continuously monitor server resources (CPU, memory, storage) to ensure that the server is not overloaded and can handle peak demands.
 
 # **    Explain how hashing verifies data integrity using non-technical terms.**
 
@@ -43,22 +49,22 @@ This is where hashing comes in.
 
 **    Creation of the "Fingerprint"**:
 
-    Before sending the new command interface, the engineering team at Red Bull creates a "fingerprint" (hash) of the data. This "fingerprint" is a long sequence of characters that is unique to this specific data.
-    For example, let's say the created "fingerprint" is something like "abc123".
+Before sending the new command interface, the engineering team at Red Bull creates a "fingerprint" (hash) of the data. This "fingerprint" is a long sequence of characters that is unique to this specific data.
+For example, let's say the created "fingerprint" is something like "abc123".
 
 **    Sending the Data and the "Fingerprint":**
 
-    The engineering team sends the new command interface along with the "fingerprint" (abc123) to the team working on the engine.
+The engineering team sends the new command interface along with the "fingerprint" (abc123) to the team working on the engine.
 
 **    Verification of the "Fingerprint":**
 
-    When the team working on the engine receives the data, they generate their own "fingerprint" of the received data.
-    If the "fingerprint" they generated matches "abc123", they can be sure that the data was not altered during transmission. This means that the command interface is exactly as it was originally created by the engineering team.
+When the team working on the engine receives the data, they generate their own "fingerprint" of the received data.
+If the "fingerprint" they generated matches "abc123", they can be sure that the data was not altered during transmission. This means that the command interface is exactly as it was originally created by the engineering team.
 
 **    Detection of Changes:**
 
-    If Mercedes tried to alter the data during transmission, the "fingerprint" of the altered data would be different from "abc123".
-    For example, if the "fingerprint" generated by the engine team is "xyz789" instead of "abc123", they will immediately know that the data has been altered.
+If Mercedes tried to alter the data during transmission, the "fingerprint" of the altered data would be different from "abc123".
+For example, if the "fingerprint" generated by the engine team is "xyz789" instead of "abc123", they will immediately know that the data has been altered.
 
 In this way, using hashing, Red Bull can ensure the integrity of the data sent between its teams, even if someone tries to interfere during the process. The unique "fingerprint" created by hashing allows for a simple and effective verification that the data has not been modified.
 
@@ -67,18 +73,18 @@ In this way, using hashing, Red Bull can ensure the integrity of the data sent b
 
 **Hashing**:
 
-    Purpose: Hashing is used to create a unique and fixed "fingerprint" of a set of data.
+Purpose: Hashing is used to create a unique and fixed "fingerprint" of a set of data.
 
-    Operation: A hashing algorithm, such as MD5 or SHA-1, generates a hash of fixed size from the original data. This hash is unique to each set of data, and any changes to the data will result in a completely different hash.
+Operation: A hashing algorithm, such as MD5 or SHA-1, generates a hash of fixed size from the original data. This hash is unique to each set of data, and any changes to the data will result in a completely different hash.
 
-    Practical Example: Red Bull uses the SHA-256 algorithm to create a hash of the design plans for their new car. The resulting hash is like a unique digital signature of these plans. If someone tries to alter the plans, even just one character, the resulting hash will be completely different.
+Practical Example: Red Bull uses the SHA-256 algorithm to create a hash of the design plans for their new car. The resulting hash is like a unique digital signature of these plans. If someone tries to alter the plans, even just one character, the resulting hash will be completely different.
 
 **Encryption**:
 
-    Purpose: Encryption is used to transform readable data into an unreadable form, called ciphertext, to protect the confidentiality of the data.
+Purpose: Encryption is used to transform readable data into an unreadable form, called ciphertext, to protect the confidentiality of the data.
 
-    Operation: An encryption algorithm, such as AES (Advanced Encryption Standard), uses a key to transform the original data into ciphertext. Only those with the correct key can decrypt the ciphertext and retrieve the original data.
+Operation: An encryption algorithm, such as AES (Advanced Encryption Standard), uses a key to transform the original data into ciphertext. Only those with the correct key can decrypt the ciphertext and retrieve the original data.
 
-    Practical Example: Suppose Red Bull uses AES encryption to protect the performance details of their new Formula 1 engine during transmission to their racing team. Without the correct decryption key, anyone intercepting the data will see only incomprehensible ciphertext.
+Practical Example: Suppose Red Bull uses AES encryption to protect the performance details of their new Formula 1 engine during transmission to their racing team. Without the correct decryption key, anyone intercepting the data will see only incomprehensible ciphertext.
 
 Both techniques are valuable in different data security contexts, with hashing primarily used to verify data integrity and encryption used to protect data confidentiality.
