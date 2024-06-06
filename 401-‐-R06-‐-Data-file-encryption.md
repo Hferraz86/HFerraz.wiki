@@ -1,5 +1,5 @@
 
-# **    You have been made responsible for the company’s file server. How would you preserve the three elements of the CIA triad?**
+# **You have been made responsible for the company’s file server. How would you preserve the three elements of the CIA triad?**
 
 The CIA triad refers to Confidentiality, Integrity, and Availability.
 
