@@ -10,7 +10,9 @@ Let's imagine the Red Bull F1 team; it would be a disaster for them if Mercedes 
 They can implement:
 
     Access Control: Implement strict access controls to ensure that only authorized personnel have access to sensitive data. This can be achieved through role-based access control (RBAC).
+
     Strong Authentication: Use strong authentication mechanisms, such as multi-factor authentication (MFA), to ensure that only authorized individuals can access the systems.
+
     Encryption: Encrypt sensitive data, both at rest and in transit, to prevent unauthorized third parties from reading this data.
     Monitoring and Logs: Implement continuous monitoring and access logs to quickly detect and respond to unauthorized access attempts.
 
