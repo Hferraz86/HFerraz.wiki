@@ -20,8 +20,11 @@ The use of PowerShell Empire typically falls into the "Actions on Objectives" st
 
 
 **Listener**: This is set up to receive connections from agents deployed on target systems.
+
 **Stager**: This initial script is used to establish a connection between the target machine and the attacker's listener.
+
 **Agent**: Once the stager executes, it deploys an agent that runs in memory on the target machine. The agent maintains a persistent connection to the attacker's listener.
+
 **Modules**: These are the tools and scripts that can be executed through the agent to perform various tasks, such as information gathering, privilege escalation, and lateral movement within the network.
 
 **Resources:**
