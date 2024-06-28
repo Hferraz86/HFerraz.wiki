@@ -10,6 +10,7 @@ APT29 (Cozy Bear)
 APT32 (OceanLotus)
 APT33
 FIN7
+
 The use of PowerShell Empire typically falls into the "Actions on Objectives" step of the Cyber Kill Chain. This step involves achieving the attackers’ goals, which could include data exfiltration, network persistence, or other malicious activities.
 
 # **What are the four main components needed to pull off an attack using PS Empire?**
