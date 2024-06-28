@@ -11,3 +11,10 @@ PowerShell is like a Swiss Army knife for computers—it can do many different t
 **Implementing Constrained Language Mode:** Think of this as setting strict rules for what PowerShell is allowed to do, much like airport security only allowing certain items through. Constrained Language Mode limits PowerShell's functionality, making it harder for hackers to use it for malicious purposes.
 
 **Using PowerShell Logging and Monitoring:** This is like having surveillance cameras in the airport to monitor every corner. By enabling extensive logging and regularly monitoring PowerShell activities, we can spot unusual or unauthorized uses of PowerShell quickly, allowing us to respond before any serious damage occurs.
+
+**Resources:**
+
+[Cyber Threat Analyst: Key Job Skills and Expected Salary](https://www.spiceworks.com/it-security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
+
+[Tracking, Detecting, and Thwarting PowerShell-based Malware and Attacks](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
+
