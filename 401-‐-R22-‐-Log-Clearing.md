@@ -13,6 +13,13 @@ Similarly, a hacker clears log files to erase any evidence of their presence or 
 
 **Windows Event Viewer:** Another method is to use the Windows Event Viewer. Navigate to the logs in the Event Viewer, select the type of log you want to clear, and choose the "Clear All Events" option. Even if auditing is disabled, this helps remove any signs of suspicious activity.
 
+
+**With administrator privileges, the event logs can be cleared with the following utility commands:**
+
+wevtutil cl system
+wevtutil cl application
+wevtutil cl security
+
 # **Four Steps in the Process of Covering Your Tracks**
 
 **Disable Auditing:** The first step is to turn off auditing because, without logs, there is no evidence of the actions taken.
