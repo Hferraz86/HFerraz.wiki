@@ -17,7 +17,9 @@ Similarly, a hacker clears log files to erase any evidence of their presence or 
 **With administrator privileges, the event logs can be cleared with the following utility commands:**
 
 wevtutil cl system
+
 wevtutil cl application
+
 wevtutil cl security
 
 # **Four Steps in the Process of Covering Your Tracks**
