@@ -28,6 +28,7 @@ By following these steps, a hacker can make it difficult to identify and track t
 **Resources:**
 
 [Ethical hacking: Log tampering 101](https://www.infosecinstitute.com/resources/hacking/ethical-hacking-log-tampering-101/)
+
 [Guide to Data-Centric System 3 4 Threat Modeling](https://csrc.nist.gov/files/pubs/sp/800/154/ipd/docs/sp800_154_draft.pdf)
 
 
